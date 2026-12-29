@@ -54,7 +54,7 @@ The site does not require a Node.js build step.
 
 ## Forms
 
-The general contact enquiry and iKhaya Golden Mic application forms currently use the FormSubmit AJAX endpoint configured for `info@nexusville.co.za`. FormSubmit may require recipient activation before first use. Confirm live delivery with a test submission; a successful browser response alone is not proof that the mailbox received the message.
+The general contact form routes by selected topic: careers to `careers@nexusville.co.za`, customer support to `support@nexusville.co.za`, sales/business solutions to `sales@nexusville.co.za`, NYADF to `nyadf@nexusville.co.za`, and general/investment/partnership enquiries to `info@nexusville.co.za`. iKhaya Golden Mic applications go to `info@nexusville.co.za`. FormSubmit may require activation for each recipient before first use. Confirm live delivery with test submissions to each destination; a successful browser response alone is not proof that a mailbox received the message.
 
 Do not add passwords, identity numbers or other sensitive information to public forms or repository files.
 
