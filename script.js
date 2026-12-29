@@ -109,7 +109,8 @@
       var status = form.querySelector('[role="status"]');
       var button = form.querySelector('button[type="submit"]');
       var originalText = button ? button.textContent : '';
-      if (form.querySelector('[name="_honey"]').value) return;
+      var honeyField = form.querySelector('[name="_honey"]');
+      if (honeyField && honeyField.value) return;
       if (button) { button.disabled = true; button.textContent = 'Sending…'; }
       if (status) status.textContent = 'Sending your enquiry securely…';
       try {
@@ -121,7 +122,7 @@
           body: JSON.stringify(payload)
         });
         var result = await response.json();
-        if (!response.ok || result.success === false) throw new Error(result.message || 'Submission failed');
+        if (!response.ok || result.success === false || result.success === 'false') throw new Error(result.message || 'Submission failed');
         if (status) status.textContent = 'Thank you. Your enquiry has been accepted by the form service for delivery to Nexusville. We will respond using the contact details you provided.';
         form.reset();
       } catch (error) {
