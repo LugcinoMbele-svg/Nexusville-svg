@@ -135,7 +135,7 @@
         if (status) status.textContent = 'Thank you. Your enquiry has been accepted by the form service for delivery to Nexusville. We will respond using the contact details you provided.';
         form.reset();
       } catch (error) {
-        if (status) status.textContent = 'We could not submit your enquiry. Please try again or email info@nexusville.co.za directly.';
+        if (status) status.textContent = 'We could not submit your enquiry. Please try again or email ' + recipient + ' directly.';
       } finally {
         if (button) { button.disabled = false; button.textContent = originalText; }
       }
