@@ -1,4 +1,4 @@
-# Nexusville (Pty) Ltd — public website crawler instructions
+# Nexusville — public search-engine crawling policy
 User-agent: *
 Allow: /
 

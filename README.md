@@ -1,74 +1,77 @@
-# Nexusville (Pty) Ltd — Official Website
+# Nexusville Group — Official Website
 
 **Building Sustainable Futures.**
 
-This repository contains the production static website for Nexusville (Pty) Ltd, a South African infrastructure and integrated development company. The site is built with HTML, CSS and vanilla JavaScript and is published from the repository root.
+This repository contains the public Nexusville website, built with static HTML, CSS and vanilla JavaScript and published from the repository root.
 
 ## Corporate identity
 
-- **Legal entity:** Nexusville (Pty) Ltd
+- **Group brand:** Nexusville Group
+- **Lead operating company featured on this website:** Nexusville (Pty) Ltd
 - **CIPC registration:** 2026/260391/07
+- **Country:** South Africa
 - **Website:** https://nexusville.co.za/
 - **General enquiries:** info@nexusville.co.za
-- **Tagline:** Building Sustainable Futures.
+- **Telephone:** +27 60 471 6302
 
-Nexusville (Pty) Ltd focuses on four connected divisions:
+Nexusville (Pty) Ltd focuses on infrastructure and integrated development, including infrastructure and property, energy and utilities, agriculture and food security, and business solutions. Nexusville Developments (Pty) Ltd is the group's ICT-focused company. The companies are distinct legal entities.
 
-1. Infrastructure & Property
-2. Energy & Utilities
-3. Agriculture & Food Security
-4. Business Solutions
+## Published pages
 
-Nexusville Developments (Pty) Ltd is a separate group company focused on ICT and digital solutions. It is not the legal entity represented by this website.
+- Home — `index.html`
+- About — `about.html`
+- Company Profile — `company-profile.html`
+- Strategic Divisions — `divisions.html`
+- Development Opportunities — `development-opportunities.html`
+- Green Village — `green-village.html`
+- Partnerships — `partnerships.html`
+- iKhaya Golden Mic — `ikhaya-golden-mic.html`
+- Contact — `contact.html`
+- Personal Biography — `biography.html`
+- Privacy Policy — `privacy-policy.html`
+- Cookie Policy — `cookie-policy.html`
+- POPIA Information — `popia.html`
+- PAIA Manual — `paia-manual.html`
+- Terms — `terms.html`
+- Disclaimer — `disclaimer.html`
 
-## Website pages
-
-- `index.html` — homepage
-- `about.html` — company overview
-- `company-profile.html` — corporate profile
-- `divisions.html` — four strategic divisions and connected development pillars
-- `development-opportunities.html` — development opportunities
-- `green-village.html` — integrated development concept
-- `partnerships.html` — partnership information
-- `ikhaya-golden-mic.html` — iKhaya Golden Mic programme and applications
-- `contact.html` — general enquiries
-- `biography.html` — standalone founder biography
-- Legal and information pages: privacy, cookies, terms, disclaimer, POPIA and PAIA.
-
-## SEO and crawling
+## Search engine files
 
 - XML sitemap: https://nexusville.co.za/sitemap.xml
+- Plain-text URL list: https://nexusville.co.za/sitemap.txt
 - Crawler instructions: https://nexusville.co.za/robots.txt
-- Each indexable HTML page should have a unique title, meta description and canonical URL.
-- Keep sitemap URLs aligned with live, canonical pages.
-- Do not block public pages or required assets in `robots.txt`.
-- Submit the sitemap URL in Google Search Console and monitor indexing reports.
 
-## Website technology
+The XML sitemap lists the published HTML pages and uses the canonical HTTPS domain. The robots file permits public crawling and points crawlers to the XML sitemap. Review these files whenever a page is added, removed or its canonical URL changes.
 
-- HTML5
-- CSS3 (`style.css`)
-- Vanilla JavaScript (`script.js`)
-- GitHub repository and static hosting
+## Technical structure
 
-No Node.js build step is required.
+- `index.html` — production homepage
+- `style.css` — shared corporate styling
+- `script.js` — navigation, image fallback, carousel, form submission and footer-year behaviour
+- `CNAME` — custom domain configuration for GitHub Pages
 
-## Forms and email
+The site does not require a Node.js build step.
 
-The general contact form and iKhaya Golden Mic application form use the shared FormSubmit AJAX handler in `script.js` and are configured for `info@nexusville.co.za`. Form delivery must be tested in the live mailbox; FormSubmit may require recipient verification. Do not describe a form as successfully delivered until a real test message has arrived.
+## Forms
 
-## Maintenance checklist
+The general contact form routes by selected topic: careers to `careers@nexusville.co.za`, customer support to `support@nexusville.co.za`, sales/business solutions to `sales@nexusville.co.za`, NYADF to `nyadf@nexusville.co.za`, and general/investment/partnership enquiries to `info@nexusville.co.za`. iKhaya Golden Mic applications go to `info@nexusville.co.za`. FormSubmit may require activation for each recipient before first use. Confirm live delivery with test submissions to each destination; a successful browser response alone is not proof that a mailbox received the message.
 
-- Check all internal links after adding or removing pages.
-- Keep canonical URLs and the XML sitemap current.
-- Check the live `robots.txt` and sitemap after deployment.
-- Test forms and verify email receipt.
-- Check mobile navigation, keyboard access and responsive layouts.
-- Review image loading, page speed and accessibility.
-- Verify Search Console coverage and indexing separately from successful hosting deployment.
+Do not add passwords, identity numbers or other sensitive information to public forms or repository files.
 
-## Important
+## Publishing and maintenance checklist
 
-Project concepts and development opportunities remain subject to due diligence, feasibility, funding, statutory approvals and formal agreements. Website publication does not imply that a project has secured land, finance, permits or government approval.
+1. Keep the canonical host consistent: `https://nexusville.co.za/`.
+2. Keep `sitemap.xml`, `sitemap.txt` and `robots.txt` aligned with published pages.
+3. Check internal links after every page rename or removal.
+4. Test forms on the live domain and confirm receipt in the destination mailbox.
+5. Check mobile navigation, keyboard access, contrast and image loading.
+6. Submit or refresh the sitemap in Google Search Console after deployment.
+7. Keep legal and privacy information accurate and current.
+
+## Brand direction
+
+The corporate website uses a clean white/paper background, light-blue accents and dark ink/black typography. Avoid gold and yellow styling. The brand tagline is **Building Sustainable Futures.**
+
+---
 
 © 2026 Nexusville (Pty) Ltd. All rights reserved.

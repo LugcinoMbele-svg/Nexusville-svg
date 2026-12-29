@@ -116,7 +116,16 @@
       try {
         var payload = {};
         new FormData(form).forEach(function (value, key) { payload[key] = value; });
-        var response = await fetch('https://formsubmit.co/ajax/info@nexusville.co.za', {
+        var recipient = 'info@nexusville.co.za';
+        if (form.id === 'contact-enquiry') {
+          var topicField = form.querySelector('[name="topic"]');
+          var topic = topicField ? topicField.value.toLowerCase() : '';
+          if (topic.indexOf('career') !== -1) recipient = 'careers@nexusville.co.za';
+          else if (topic.indexOf('support') !== -1) recipient = 'support@nexusville.co.za';
+          else if (topic.indexOf('sales') !== -1 || topic.indexOf('business solutions') !== -1) recipient = 'sales@nexusville.co.za';
+          else if (topic.indexOf('nyadf') !== -1) recipient = 'nyadf@nexusville.co.za';
+        }
+        var response = await fetch('https://formsubmit.co/ajax/' + recipient, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify(payload)
@@ -126,7 +135,7 @@
         if (status) status.textContent = 'Thank you. Your enquiry has been accepted by the form service for delivery to Nexusville. We will respond using the contact details you provided.';
         form.reset();
       } catch (error) {
-        if (status) status.textContent = 'We could not submit your enquiry. Please try again or email info@nexusville.co.za directly.';
+        if (status) status.textContent = 'We could not submit your enquiry. Please try again or email ' + recipient + ' directly.';
       } finally {
         if (button) { button.disabled = false; button.textContent = originalText; }
       }
