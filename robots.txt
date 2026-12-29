@@ -1,0 +1,5 @@
+# Nexusville (Pty) Ltd — public website crawler instructions
+User-agent: *
+Allow: /
+
+Sitemap: https://nexusville.co.za/sitemap.xml
