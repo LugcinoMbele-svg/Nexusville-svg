@@ -16,3 +16,27 @@ footer.site{background:#061522;color:var(--on-dark);padding:54px 0 28px;border-t
 @media(max-width:900px){.nav-toggle{display:block}nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 0;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(0,0,0,.1);gap:0}nav.main.open{display:flex}nav.main a{padding:13px 24px;border:0}.contact-grid{grid-template-columns:1fr}footer.site .footer-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 36px)}header.site .wrap{padding:12px 18px}.hero .wrap{padding:54px 18px}.hero h1{font-size:2.55rem}section{padding:52px 0}footer.site .footer-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Unified Nexusville signature: light blue, black and white */
+:root{--ink:#071522!important;--ink2:#102b3b!important;--forest:#071522!important;--green:#397f9d!important;--blue:#8fc9e2!important;--blue2:#c9e8f4!important;--mint:#f3f8fb!important;--paper:#fff!important;--paper-soft:#f3f8fb!important;--line:#dce7ed!important;--muted:#667985!important}
+body{background:#fff!important;color:#314553!important}
+header{background:rgba(255,255,255,.97)!important;border-bottom:1px solid #dce7ed!important;box-shadow:0 5px 22px rgba(7,21,34,.045)}
+.brand,.wordmark,.brand strong,.wordmark strong{color:#071522!important}
+.brand small,.brand .tag,.wordmark span,.eyebrow,.section-label,.kicker,.item small,.pillar-no,.credential span{color:#397f9d!important}
+nav a{color:#314553!important}nav a:hover{color:#071522!important}
+.hero:not(.profile-hero){background:linear-gradient(120deg,#edf7fb,#fff 72%)}
+.hero h1,.hero h2,.section h2{color:#071522}
+.section.alt,.pillars,.credentials{background:#f3f8fb!important;border-color:#dce7ed!important}
+.note,.notice{background:#edf7fb!important;border-left-color:#8fc9e2!important}
+.cta,.statement,footer{background:#071522!important;color:#e5eef3!important;border-color:#8fc9e2!important}
+.cta h2,.statement h2,footer h3,footer h4{color:#fff!important}
+.cta p,.statement p,footer p{color:#c3d1d9!important}
+footer a,.footer-links a{color:#e1edf2!important}footer a:hover,.footer-links a:hover{color:#8fc9e2!important}
+.btn,.button.primary,.nav-cta{background:#8fc9e2!important;border-color:#8fc9e2!important;color:#071522!important}
+.btn:hover,.button.primary:hover,.nav-cta:hover{background:#c9e8f4!important;color:#071522!important}
+.button.outline{border-color:#8fc9e2!important;color:#fff!important}
+.menu,.nav-toggle{background:#fff!important;border:1px solid #c5d6df!important;color:#071522!important}
+.pillar,.item,.credential,.fact,.pillar-box,.card{border-color:#dce7ed!important}
+input,textarea,select{border-color:#c5d6df!important}
+@media(max-width:900px){nav.open{background:#fff!important}nav.open a{color:#314553!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
