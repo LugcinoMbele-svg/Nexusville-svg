@@ -141,3 +141,22 @@
   });
 })();
                       
+
+/* iKhaya Golden Mic: require guardian details only for applicants under 18 */
+(function () {
+  var form = document.getElementById('ikhaya-application');
+  if (!form) return;
+  var age = form.querySelector('[name="Age group"]');
+  var guardian = form.querySelector('#guardian');
+  var confirmation = form.querySelector('#guardian-confirmation');
+  if (!age || !guardian || !confirmation) return;
+  function syncGuardianRequirements() {
+    var isMinor = age.value === 'Under 18';
+    guardian.required = isMinor;
+    confirmation.required = isMinor;
+    guardian.setAttribute('aria-required', isMinor ? 'true' : 'false');
+    confirmation.setAttribute('aria-required', isMinor ? 'true' : 'false');
+  }
+  age.addEventListener('change', syncGuardianRequirements);
+  syncGuardianRequirements();
+})();

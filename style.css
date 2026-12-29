@@ -40,3 +40,14 @@ footer a,.footer-links a{color:#e1edf2!important}footer a:hover,.footer-links a:
 input,textarea,select{border-color:#c5d6df!important}
 @media(max-width:900px){nav.open{background:#fff!important}nav.open a{color:#314553!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* iKhaya Golden Mic homepage feature */
+.golden-promo{padding:76px 0;background:linear-gradient(110deg,#071522,#102b3b);color:#fff;border-top:4px solid #8fc9e2}
+.golden-promo-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.golden-promo h2{color:#fff;font-size:clamp(2.4rem,5vw,4rem);margin:12px 0}
+.golden-promo p{max-width:650px;color:#d0dce3;margin:0 0 26px}
+.golden-promo-mark{min-height:240px;border:1px solid #8fc9e2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;background:radial-gradient(circle at center,#203b4a,#071522 70%);box-shadow:inset 0 0 50px #8fc9e211}
+.golden-promo-mark span{font-size:clamp(2.3rem,5vw,4.4rem);font-weight:900;letter-spacing:.06em;color:#fff}
+.golden-promo-mark strong{font:500 clamp(1.4rem,3vw,2.4rem) Georgia,serif;color:#c9e8f4;letter-spacing:.05em}
+.golden-promo-mark small{margin-top:15px;color:#8fc9e2;letter-spacing:.2em;font-size:.66rem}
+@media(max-width:760px){.golden-promo-grid{grid-template-columns:1fr}.golden-promo{padding:54px 0}}
