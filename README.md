@@ -1,341 +1,74 @@
-# Nexusville Group
+# Nexusville (Pty) Ltd — Official Website
 
 **Building Sustainable Futures.**
 
-This repository contains the production static website for Nexusville Group, deployed from the repository root. The website uses HTML, CSS and vanilla JavaScript so it can be maintained without a Node.js build step.
+This repository contains the production static website for Nexusville (Pty) Ltd, a South African infrastructure and integrated development company. The site is built with HTML, CSS and vanilla JavaScript and is published from the repository root.
 
-## Group structure
+## Corporate identity
 
-- **Nexusville (Pty) Ltd** — infrastructure development, construction, property, renewable energy, agriculture, manufacturing, logistics and integrated development.
-- **Nexusville Developments (Pty) Ltd** — the group's ICT and digital solutions company. See [the ICT page](https://nexusville.co.za/nexusville-developments.html).
+- **Legal entity:** Nexusville (Pty) Ltd
+- **CIPC registration:** 2026/260391/07
+- **Website:** https://nexusville.co.za/
+- **General enquiries:** info@nexusville.co.za
+- **Tagline:** Building Sustainable Futures.
+
+Nexusville (Pty) Ltd focuses on four connected divisions:
+
+1. Infrastructure & Property
+2. Energy & Utilities
+3. Agriculture & Food Security
+4. Business Solutions
+
+Nexusville Developments (Pty) Ltd is a separate group company focused on ICT and digital solutions. It is not the legal entity represented by this website.
 
 ## Website pages
 
-- Home, About, Development Sectors, Programmes
-- Construction, Business Solutions, ICT & Digital
-- Partners, Founder, Literature
-- Contact and legal / privacy notices
+- `index.html` — homepage
+- `about.html` — company overview
+- `company-profile.html` — corporate profile
+- `divisions.html` — four strategic divisions and connected development pillars
+- `development-opportunities.html` — development opportunities
+- `green-village.html` — integrated development concept
+- `partnerships.html` — partnership information
+- `ikhaya-golden-mic.html` — iKhaya Golden Mic programme and applications
+- `contact.html` — general enquiries
+- `biography.html` — standalone founder biography
+- Legal and information pages: privacy, cookies, terms, disclaimer, POPIA and PAIA.
 
-## Development notes
+## SEO and crawling
 
-- Production entry point: `index.html`
-- Shared styling: `style.css`
-- Shared site behaviour: `script.js`
-- Sitemap: `sitemap.xml`; crawler rules: `robots.txt`
+- XML sitemap: https://nexusville.co.za/sitemap.xml
+- Crawler instructions: https://nexusville.co.za/robots.txt
+- Each indexable HTML page should have a unique title, meta description and canonical URL.
+- Keep sitemap URLs aligned with live, canonical pages.
+- Do not block public pages or required assets in `robots.txt`.
+- Submit the sitemap URL in Google Search Console and monitor indexing reports.
 
-The former unused React/Vite application has been removed to avoid maintaining two competing website implementations. The static website is the single source of truth.
-
-**Important:** Contact forms currently prepare email drafts and do not submit directly to a server. The current website scope is corporate information and enquiries; customer accounts, checkout and payment processing are excluded.
-
----
-
-
-🌍 About Nexusville
-
-Nexusville is being developed as a platform for practical and sustainable development initiatives across multiple sectors.
-
-Our areas of focus include:
-
-- Infrastructure Development
-- Renewable Energy
-- ICT & Technology
-- Property Development
-- Sustainable Development
-- Smart Development
-- Community Development
-- Youth & Enterprise Development
-- Digital Innovation
-- Literature & Creative Projects
-
-Our vision is to support projects that create long-term economic, social and environmental value.
-
----
-
-🎯 Vision
-
-To build sustainable development ecosystems that connect people, infrastructure, technology and opportunity.
-
-🚀 Mission
-
-To develop and support innovative solutions that contribute to sustainable infrastructure, economic participation, technological advancement and community development.
-
-💡 Tagline
-
-«Building Sustainable Futures.»
-
----
-
-🌐 Website
-
-The Nexusville website provides information about the company, its development sectors, programs, partnerships, founder and digital literature.
-
-Website Sections
-
-- Home
-- About
-- Services
-- Programs
-- Partners
-- Founder
-- Literature
-- Contact
-
----
-
-🏗️ Core Development Areas
-
-Infrastructure Development
-
-Nexusville explores infrastructure solutions including:
-
-- Roads and paving
-- Water and sanitation
-- Buildings
-- Civil infrastructure
-- Community infrastructure
-- Waterfront upgrades
-- Transportation and connectivity
-
-Renewable Energy
-
-The company explores sustainable energy solutions such as:
-
-- Solar infrastructure
-- Solar street lighting
-- Renewable-energy systems
-- Energy-efficient development
-- Sustainable infrastructure
-
-ICT & Technology
-
-Technology initiatives include:
-
-- Digital platforms
-- GIS and mapping
-- Smart development
-- Digital project systems
-- AI-assisted development
-- Technology-enabled infrastructure
-
-Property Development
-
-Development concepts may include:
-
-- Residential developments
-- Affordable housing
-- Commercial property
-- Student accommodation
-- Sustainable communities
-- Mixed-use developments
-
----
-
-🤝 Strategic Partnerships
-
-Nexusville seeks to develop strategic partnerships with organisations involved in community development, youth empowerment, arts, technology and sustainable development.
-
-Current ecosystem relationships include:
-
-Nomduva Community Empowerment Project (NCEP)
-
-A community empowerment organisation focused on youth development, skills development, entrepreneurship, creative arts, environmental care and community initiatives.
-
-National Youth Arts & Development Foundation (NYADF)
-
-A youth-focused development organisation working across youth empowerment, business development, arts, disability support and community development.
-
----
-
-📚 Nexusville Literature
-
-The Nexusville ecosystem also supports literature and creative projects.
-
-The website includes a digital literature section where visitors can discover books, publications and creative works.
-
----
-
-💻 Technology Stack
-
-The website is being developed using modern web technologies.
-
-Frontend
+## Website technology
 
 - HTML5
-- CSS3
-- JavaScript
+- CSS3 (`style.css`)
+- Vanilla JavaScript (`script.js`)
+- GitHub repository and static hosting
 
-Development Platform
+No Node.js build step is required.
 
-- GitHub
-- GitHub Pages / Web Hosting
+## Forms and email
 
-Future Development
+The general contact form and iKhaya Golden Mic application form use the shared FormSubmit AJAX handler in `script.js` and are configured for `info@nexusville.co.za`. Form delivery must be tested in the live mailbox; FormSubmit may require recipient verification. Do not describe a form as successfully delivered until a real test message has arrived.
 
-Potential future technologies include:
+## Maintenance checklist
 
-- APIs
-- Database integration
-- Online forms
-- E-commerce functionality
-- Payment integration
-- CMS functionality
-- AI-powered tools
-- GIS integration
-- Digital project management systems
+- Check all internal links after adding or removing pages.
+- Keep canonical URLs and the XML sitemap current.
+- Check the live `robots.txt` and sitemap after deployment.
+- Test forms and verify email receipt.
+- Check mobile navigation, keyboard access and responsive layouts.
+- Review image loading, page speed and accessibility.
+- Verify Search Console coverage and indexing separately from successful hosting deployment.
 
----
+## Important
 
-📁 Project Structure
+Project concepts and development opportunities remain subject to due diligence, feasibility, funding, statutory approvals and formal agreements. Website publication does not imply that a project has secured land, finance, permits or government approval.
 
-Nexusville/
-│
-├── index.html
-├── about.html
-├── services.html
-├── programs.html
-├── partners.html
-├── founder.html
-├── store.html
-├── contact.html
-│
-├── style.css
-├── script.js
-│
-├── assets/
-│   ├── images/
-│   ├── icons/
-│   └── documents/
-│
-└── README.md
-
----
-
-🎨 Website Design
-
-The Nexusville website is designed to communicate:
-
-- Professionalism
-- Innovation
-- Sustainability
-- Development
-- Technology
-- Opportunity
-- Community impact
-
-The design is intended to be responsive and accessible across:
-
-- Mobile phones
-- Tablets
-- Laptops
-- Desktop computers
-
----
-
-📱 Responsive Design
-
-The website is being developed with a mobile-first approach.
-
-The interface should adapt to different screen sizes while maintaining:
-
-- Clear navigation
-- Readable typography
-- Accessible buttons
-- Responsive layouts
-- Optimised images
-- Fast loading performance
-
----
-
-🔐 Company Information
-
-Company: Nexusville (Pty) Ltd
-
-Registration Number: 2026/260391/07
-
-Country: South Africa
-
-Tagline: Building Sustainable Futures.
-
----
-
-🛠️ Development Status
-
-The Nexusville website is currently under active development.
-
-Current Stage
-
-- [x] Website concept
-- [x] Homepage structure
-- [ ] Homepage styling
-- [ ] JavaScript functionality
-- [ ] About page
-- [ ] Services page
-- [ ] Programs page
-- [ ] Partners page
-- [ ] Founder page
-- [ ] Literature store
-- [ ] Contact page
-- [ ] Mobile optimisation
-- [ ] SEO optimisation
-- [ ] Final testing
-- [ ] Production deployment
-
----
-
-🚀 Future Roadmap
-
-Future versions of the Nexusville platform may include:
-
-1. Online partnership applications
-2. Project submission forms
-3. Digital literature store
-4. Online payment functionality
-5. Investor and funding information
-6. Development project portfolio
-7. Interactive maps
-8. AI-powered development tools
-9. Partner engagement
-10. Online business and development resources
-
----
-
-🤝 Collaboration
-
-Nexusville welcomes opportunities for collaboration with:
-
-- Development organisations
-- Technology companies
-- Construction companies
-- Renewable energy companies
-- Investors
-- Government and development institutions
-- Community organisations
-- Youth organisations
-- Professional service providers
-- Strategic partners
-
----
-
-📩 Contact
-
-For partnership, development and general enquiries, please use the contact information published on the official Nexusville website.
-
-Official Website:
-
-"https://nexusville.co.za"
-
----
-
-📄 Licence
-
-© 2026 Nexusville (Pty) Ltd.
-
-All rights reserved unless otherwise stated.
-
-The Nexusville name, branding, content and proprietary development concepts may not be reproduced or commercially used without appropriate permission.
-
----
-
-NEXUSVILLE
-
-Building Sustainable Futures.
+© 2026 Nexusville (Pty) Ltd. All rights reserved.
