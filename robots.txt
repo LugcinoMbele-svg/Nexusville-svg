@@ -1,0 +1,5 @@
+# Nexusville — public search-engine crawling policy
+User-agent: *
+Allow: /
+
+Sitemap: https://nexusville.co.za/sitemap.xml
