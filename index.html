@@ -66,6 +66,41 @@
 <meta property="og:url" content="https://nexusville.co.za/">
 <meta property="og:site_name" content="Nexusville Group">
 <meta name="twitter:card" content="summary_large_image">
+
+  <style id="homepage-layout-and-group-visual-fix">
+    /* Homepage only: keep every full-width section aligned to the viewport. */
+    html, body { width:100%; max-width:100%; min-width:0; overflow-x:clip; }
+    body { margin:0; }
+    body > .topline, body > header, body > main, body > footer,
+    main, main > section { width:100%; max-width:none; }
+    main { display:block; margin:0; }
+    main > section { margin-left:0; margin-right:0; }
+    main > section > .wrap,
+    main > section .wrap { width:min(1200px, calc(100% - 48px)); max-width:1200px; margin-left:auto; margin-right:auto; }
+    .hero { width:100%; max-width:none; min-width:0; }
+    .group-company-card { padding:0; }
+    .group-company-image { display:block; width:100%; height:clamp(190px, 23vw, 290px); object-fit:cover; }
+    .group-company-card-content { padding:28px 30px 30px; }
+    .group-company-card:before { z-index:1; }
+    .group-company-card h3 { line-height:1.16; }
+    .group-company-card p { line-height:1.7; }
+    .ncee-home-images { min-width:0; }
+    .ncee-home-images img { min-width:0; }
+    @media (min-width:901px) {
+      .nav { width:min(1440px, calc(100% - 56px)); max-width:1440px; margin-inline:auto; gap:18px; }
+      nav { flex-wrap:wrap; justify-content:flex-end; gap:10px 17px; max-width:76%; }
+      nav a { white-space:nowrap; }
+      .hero { min-height:clamp(680px, 82vh, 860px); }
+      .group-company-grid { align-items:stretch; }
+    }
+    @media (max-width:700px) {
+      main > section > .wrap,
+      main > section .wrap { width:calc(100% - 36px); }
+      .group-company-image { height:220px; }
+      .group-company-card-content { padding:24px; }
+    }
+  </style>
+
 </head>
 <body>
   <div class="topline"></div>
@@ -132,7 +167,7 @@
         </div>
       </div>
     </section>
-<section class="group-companies" aria-labelledby="group-companies-title"><div class="wrap"><div class="section-label">Nexusville Group · Our companies</div><h2 id="group-companies-title">Two specialised companies. One connected vision.</h2><p class="group-intro">Our group brings together infrastructure-led development and ICT capability through distinct companies with clearly defined areas of focus.</p><div class="group-company-grid"><article class="group-company-card"><span class="group-company-type">INFRASTRUCTURE &amp; INTEGRATED DEVELOPMENT</span><h3>Nexusville (Pty) Ltd</h3><p>Infrastructure and property, energy and utilities, agriculture and food security, and business solutions.</p><strong>CIPC · 2026/260391/07</strong><a href="company-profile.html">Explore company profile ↗</a></article><article class="group-company-card group-company-ict"><span class="group-company-type">INFORMATION &amp; COMMUNICATIONS TECHNOLOGY</span><h3>Nexusville Developments (Pty) Ltd</h3><p>Digital infrastructure, connectivity, software platforms, systems integration and technology-enabled solutions.</p><strong>CIPC · 2026/269783/07</strong><a href="nexusville-developments.html">Explore ICT company ↗</a></article></div></div></section>
+<section class="group-companies" aria-labelledby="group-companies-title"><div class="wrap"><div class="section-label">Nexusville Group · Our companies</div><h2 id="group-companies-title">Two specialised companies. One connected vision.</h2><p class="group-intro">Our group brings together infrastructure-led development and ICT capability through distinct companies with clearly defined areas of focus.</p><div class="group-company-grid"><article class="group-company-card"><img class="group-company-image" src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Contemporary infrastructure and built environment development" loading="lazy" width="1100" height="620"><div class="group-company-card-content"><span class="group-company-type">INFRASTRUCTURE &amp; INTEGRATED DEVELOPMENT</span><h3>Nexusville (Pty) Ltd</h3><p>Infrastructure and property, energy and utilities, agriculture and food security, and business solutions.</p><strong>CIPC · 2026/260391/07</strong><a href="company-profile.html">Explore company profile ↗</a></div></article><article class="group-company-card group-company-ict"><img class="group-company-image" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Modern digital infrastructure and technology server systems" loading="lazy" width="1100" height="620"><div class="group-company-card-content"><span class="group-company-type">INFORMATION &amp; COMMUNICATIONS TECHNOLOGY</span><h3>Nexusville Developments (Pty) Ltd</h3><p>Digital infrastructure, connectivity, software platforms, systems integration and technology-enabled solutions.</p><strong>CIPC · 2026/269783/07</strong><a href="nexusville-developments.html">Explore ICT company ↗</a></div></article></div></div></section>
     <style>
 .founder-preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:28px}
 .founder-preview-card{display:grid;grid-template-columns:minmax(130px,220px) 1fr;background:#fff;border:1px solid var(--line,#dbe5eb);box-shadow:0 12px 30px rgba(10,30,45,.07);overflow:hidden}
