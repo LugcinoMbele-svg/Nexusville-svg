@@ -152,10 +152,10 @@
   var navs = Array.prototype.slice.call(document.querySelectorAll('header nav[aria-label="Main navigation"], .site-nav'));
   if (!navs.length) return;
   var desktop = window.matchMedia('(min-width: 901px)');
+  /* Three consistent navigation groups on every page, matching the iKhaya reference. */
   var groups = [
     {label:'Explore', test:/^(home|about|company profile|leadership|divisions|four pillars)$/i},
-    {label:'Our Work', test:/^(ict company|ict solutions|ncee ecosystem|green village|ikhaya golden mic)$/i},
-    {label:'Opportunities', test:/^(ncee investment.*|partnerships|development opportunities|partner with nexusville)$/i},
+    {label:'Our Work', test:/^(ict company|ict solutions|ncee ecosystem|ncee investment.*|green village|ikhaya golden mic|partnerships|development opportunities|partner with nexusville)$/i},
     {label:'Services', test:/^(business solutions|compliance.*|contact|my work)$/i}
   ];
   function closeMenus(nav) {
