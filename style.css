@@ -75,3 +75,16 @@ button,input,select,textarea{font-family:"Arial Narrow","Liberation Sans Narrow"
 .region-grid h3{font-size:1.15rem;margin:12px 0;color:#071522}
 .region-grid p{font-size:.9rem;margin:0}
 @media(max-width:760px){.leadership-preview-grid,.region-grid{grid-template-columns:1fr}.director-preview,.leadership-profile{align-items:flex-start;flex-direction:column}}
+
+
+/* Flagship Green Village feature */
+.green-village-preview{padding:82px 0;background:#edf7fb;border-block:1px solid #dce7ed}
+.green-village-preview-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.green-village-preview h2{font-size:clamp(2.2rem,4.5vw,3.5rem);color:#071522;margin:10px 0 18px}
+.green-village-preview p{color:#526673;max-width:62ch}
+.green-village-preview .concept-status{font-size:.68rem;font-weight:800;letter-spacing:.07em;color:#397f9d;margin:22px 0}
+.green-village-pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.green-village-pillars div{background:#fff;border:1px solid #dce7ed;padding:22px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+.green-village-pillars strong{font:900 1.2rem "Arial Black",Arial,sans-serif;color:#397f9d}
+.green-village-pillars span{font-weight:700;color:#071522}
+@media(max-width:760px){.green-village-preview-grid{grid-template-columns:1fr}.green-village-pillars{grid-template-columns:1fr 1fr}}
