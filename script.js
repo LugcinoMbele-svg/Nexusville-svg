@@ -145,3 +145,86 @@
   age.addEventListener('change', syncGuardianRequirements);
   syncGuardianRequirements();
 })();
+
+
+/* Consistent desktop dropdowns; restore the existing flat mobile menu unchanged. */
+(function () {
+  var navs = Array.prototype.slice.call(document.querySelectorAll('header nav[aria-label="Main navigation"], .site-nav'));
+  if (!navs.length) return;
+  var desktop = window.matchMedia('(min-width: 901px)');
+  var groups = [
+    {label:'Explore', test:/^(home|about|company profile|leadership|divisions|four pillars)$/i},
+    {label:'Our Work', test:/^(ict company|ict solutions|ncee ecosystem|green village|ikhaya golden mic)$/i},
+    {label:'Opportunities', test:/^(ncee investment.*|partnerships|development opportunities|partner with nexusville)$/i},
+    {label:'Services', test:/^(business solutions|compliance.*|contact|my work)$/i}
+  ];
+  function closeMenus(nav) {
+    nav.querySelectorAll('.nav-dropdown.is-open').forEach(function (item) {
+      item.classList.remove('is-open');
+      var button=item.querySelector('.nav-dropdown-toggle');
+      if(button) button.setAttribute('aria-expanded','false');
+    });
+  }
+  function ungroup(nav) {
+    var links=[];
+    nav.querySelectorAll('.nav-dropdown-menu a').forEach(function(a){links.push(a);});
+    nav.querySelectorAll(':scope > a').forEach(function(a){links.push(a);});
+    nav.querySelectorAll('.nav-dropdown').forEach(function(w){w.remove();});
+    links.forEach(function(a){nav.appendChild(a);});
+  }
+  function group(nav) {
+    if(nav.dataset.nxGrouped==='true') return;
+    var links=Array.prototype.slice.call(nav.querySelectorAll(':scope > a'));
+    if(!links.length) return;
+    var buckets=groups.map(function(g){return {group:g,links:[]};});
+    links.forEach(function(link){
+      var label=(link.textContent||'').replace(/\s+/g,' ').trim();
+      var bucket=buckets.find(function(b){return b.group.test.test(label);});
+      if(bucket) bucket.links.push(link);
+      else buckets[0].links.push(link);
+    });
+    buckets.filter(function(b){return b.links.length;}).forEach(function(bucket,index){
+      var wrap=document.createElement('div');
+      wrap.className='nav-dropdown';
+      var button=document.createElement('button');
+      button.type='button'; button.className='nav-dropdown-toggle';
+      button.textContent=bucket.group.label;
+      button.setAttribute('aria-expanded','false');
+      button.setAttribute('aria-haspopup','true');
+      var menu=document.createElement('div'); menu.className='nav-dropdown-menu';
+      menu.id='nx-nav-menu-'+Math.random().toString(36).slice(2,9);
+      button.setAttribute('aria-controls',menu.id);
+      bucket.links.forEach(function(link){menu.appendChild(link);});
+      button.addEventListener('click',function(){
+        var opening=!wrap.classList.contains('is-open');
+        closeMenus(nav);
+        wrap.classList.toggle('is-open',opening);
+        button.setAttribute('aria-expanded',opening?'true':'false');
+      });
+      wrap.appendChild(button);wrap.appendChild(menu);nav.appendChild(wrap);
+    });
+    nav.dataset.nxGrouped='true';
+    nav.addEventListener('keydown',function(event){
+      if(event.key==='Escape'){closeMenus(nav);var active=nav.querySelector('.nav-dropdown-toggle');if(active)active.focus();}
+    });
+    document.addEventListener('click',function(event){if(!nav.contains(event.target))closeMenus(nav);});
+  }
+  function sync(){
+    navs.forEach(function(nav){
+      if(desktop.matches) group(nav);
+      else if(nav.dataset.nxGrouped==='true'){ungroup(nav);delete nav.dataset.nxGrouped;}
+    });
+  }
+  sync();
+  if(desktop.addEventListener) desktop.addEventListener('change',sync);
+  else desktop.addListener(sync);
+
+  var menuButton=document.getElementById('menu-toggle');
+  var homeNav=document.getElementById('site-nav');
+  if(menuButton&&homeNav){
+    menuButton.addEventListener('click',function(){
+      var open=homeNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+})();
