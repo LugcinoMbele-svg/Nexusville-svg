@@ -1,27 +1,3 @@
-// Nexusville site scripts
-
-(function () {
-  var assetNames = {
-    'nexusville-group-companies.jpg': 'nexusville-group-companies.jpg',
-    'nexusville-nyadf-partnership.jpg': 'nexusville-nyadf-partnership.jpg',
-    'nexusville-business-solutions.png': 'nexusville-business-solutions.png',
-    'nyadf-logo.png': 'nyadf-logo.png',
-    'nomduva-logo.jpg': 'nomduva-logo.jpg',
-    'thirsty-partner.jpg': 'thirsty-partner.jpg'
-  };
-
-  document.querySelectorAll('img[src]').forEach(function (image) {
-    image.addEventListener('error', function handleImageError() {
-      var fileName = image.src.split('/').pop();
-      var assetName = assetNames[fileName];
-      if (assetName && !image.dataset.fallbackTried) {
-        image.dataset.fallbackTried = 'true';
-        image.src = '/' + assetName;
-      }
-    }, { once: true });
-  });
-})();
-
 // Mobile navigation toggle
 (function () {
   var toggle = document.querySelector('.nav-toggle');
