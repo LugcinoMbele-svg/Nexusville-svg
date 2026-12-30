@@ -206,3 +206,23 @@ header nav .nav-dropdown-menu a:focus-visible,
   .site-nav .nav-dropdown-menu{display:none!important}
   .site-nav{display:flex;flex-wrap:wrap;gap:12px}
 }
+
+
+/* Official Nexusville Group Limited logo — site-wide brand mark */
+header.site .brand, .sitebar .brand{
+  display:inline-flex;align-items:center;justify-content:flex-start;
+  width:112px;height:86px;min-width:112px;overflow:visible;
+  font-size:0!important;line-height:0!important;text-decoration:none;
+}
+header.site .brand>span,.sitebar .brand>span{display:none!important}
+header.site .brand::before,.sitebar .brand::before{
+  content:"";display:block;width:112px;height:86px;flex:0 0 112px;
+  background:url("nexusville-group-logo.webp") center/contain no-repeat;
+}
+header.site .wrap{min-height:98px}
+header.site .brand .word,header.site .brand .tag{display:none!important}
+@media(max-width:900px){
+  header.site .wrap{min-height:88px}
+  header.site .brand,.sitebar .brand{width:92px;height:70px;min-width:92px}
+  header.site .brand::before,.sitebar .brand::before{width:92px;height:70px;flex-basis:92px}
+}
