@@ -16,11 +16,19 @@ This repository contains the public Nexusville website, built with static HTML, 
 
 Nexusville (Pty) Ltd focuses on infrastructure and integrated development, including infrastructure and property, energy and utilities, agriculture and food security, and business solutions. Nexusville Developments (Pty) Ltd is the group's ICT-focused company. The companies are distinct legal entities.
 
+## Leadership and group identity
+
+- Director identified for Nexusville (Pty) Ltd: **Lugcino Ntsuzi**.
+- Nexusville (Pty) Ltd (2026/260391/07) is the lead infrastructure and integrated development company featured on the website.
+- Nexusville Developments (Pty) Ltd (2026/269783/07) is a separate ICT-focused legal entity.
+- Do not describe partners, contractors or proposed collaborators as Nexusville directors without formal appointment confirmation.
+
 ## Published pages
 
 - Home — `index.html`
 - About — `about.html`
 - Company Profile — `company-profile.html`
+- Leadership & Governance — `leadership.html`
 - Strategic Divisions — `divisions.html`
 - Development Opportunities — `development-opportunities.html`
 - Green Village — `green-village.html`
