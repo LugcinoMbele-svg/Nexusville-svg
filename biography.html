@@ -337,6 +337,54 @@
     }
   }
   </script>
+  <style id="biography-readability-fix">
+    /* Keep the biography introduction high-contrast and comfortable to read. */
+    body .hero {
+      background: linear-gradient(120deg,#eaf5ff 0%,#f7fbff 72%,#fff 100%) !important;
+      color: #071522 !important;
+    }
+    body .hero .hero-copy,
+    body .hero .hero-copy p,
+    body .hero .hero-copy h1,
+    body .hero .hero-copy .intro,
+    body .hero .eyebrow {
+      color: #071522 !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      text-shadow: none !important;
+    }
+    body .hero .hero-copy { max-width: 680px; }
+    body .hero .hero-copy > p:not(.intro) { color:#314553 !important; }
+    body .hero .eyebrow { color:#286d8b !important; }
+    body .hero .portrait-wrap {
+      width: min(100%, 320px);
+      justify-self: center;
+      margin: 0;
+    }
+    body .hero .portrait {
+      width:100%;
+      max-height:520px;
+      object-fit:cover;
+      object-position:center 20%;
+    }
+    body main { max-width: 960px; }
+    body .story-content,
+    body .story-content p,
+    body .story-content li { color:#263b4b !important; opacity:1 !important; }
+    body .story-content h2,
+    body .section-heading h2 { color:#071522 !important; }
+    body .story-label { color:#286d8b !important; }
+    body .quickfacts .fact strong { color:#0b4778 !important; }
+    body .quickfacts .fact span { color:#43596b !important; }
+    body .hero .hero-actions { gap:12px; }
+    @media(max-width:760px) {
+      body .hero .hero-inner { padding:42px 0 48px; gap:26px; }
+      body .hero .portrait-wrap { width:min(72%,280px); justify-self:center; }
+      body .hero .hero-copy h1 { font-size:clamp(2.7rem,13vw,4.2rem); }
+      body .quickfacts { margin-top:0; }
+      body main { padding-top:48px; }
+    }
+  </style>
 </head>
 <body>
   <div class="sitebar">
@@ -464,51 +512,4 @@
 </body>
 </html>
 
-  <style id="biography-readability-fix">
-    /* Keep the biography introduction high-contrast and comfortable to read. */
-    body .hero {
-      background: linear-gradient(120deg,#eaf5ff 0%,#f7fbff 72%,#fff 100%) !important;
-      color: #071522 !important;
-    }
-    body .hero .hero-copy,
-    body .hero .hero-copy p,
-    body .hero .hero-copy h1,
-    body .hero .hero-copy .intro,
-    body .hero .eyebrow {
-      color: #071522 !important;
-      opacity: 1 !important;
-      visibility: visible !important;
-      text-shadow: none !important;
-    }
-    body .hero .hero-copy { max-width: 680px; }
-    body .hero .hero-copy > p:not(.intro) { color:#314553 !important; }
-    body .hero .eyebrow { color:#286d8b !important; }
-    body .hero .portrait-wrap {
-      width: min(100%, 320px);
-      justify-self: center;
-      margin: 0;
-    }
-    body .hero .portrait {
-      width:100%;
-      max-height:520px;
-      object-fit:cover;
-      object-position:center 20%;
-    }
-    body main { max-width: 960px; }
-    body .story-content,
-    body .story-content p,
-    body .story-content li { color:#263b4b !important; opacity:1 !important; }
-    body .story-content h2,
-    body .section-heading h2 { color:#071522 !important; }
-    body .story-label { color:#286d8b !important; }
-    body .quickfacts .fact strong { color:#0b4778 !important; }
-    body .quickfacts .fact span { color:#43596b !important; }
-    body .hero .hero-actions { gap:12px; }
-    @media(max-width:760px) {
-      body .hero .hero-inner { padding:42px 0 48px; gap:26px; }
-      body .hero .portrait-wrap { width:min(72%,280px); justify-self:center; }
-      body .hero .hero-copy h1 { font-size:clamp(2.7rem,13vw,4.2rem); }
-      body .quickfacts { margin-top:0; }
-      body main { padding-top:48px; }
-    }
-  </style>
+
