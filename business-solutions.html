@@ -4,16 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Business Solutions | Nexusville (Pty) Ltd</title>
-<meta name="description" content="Explore Nexusville Business Solutions: practical enterprise support, business development, organisational readiness and pathways to sustainable growth in South Africa.">
+<meta name="description" content="Explore Nexusville Business Solutions: enterprise development, business readiness, administrative support, compliance navigation, funding readiness and practical digital solutions in South Africa.">
 <meta name="theme-color" content="#071522">
 <link rel="canonical" href="https://nexusville.co.za/business-solutions.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nexusville (Pty) Ltd">
 <meta property="og:title" content="Business Solutions | Nexusville">
-<meta property="og:description" content="Practical enterprise support and business development, building sustainable futures.">
+<meta property="og:description" content="Practical enterprise support that helps organisations build stronger foundations for sustainable growth.">
 <meta property="og:url" content="https://nexusville.co.za/business-solutions.html">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1600&amp;q=85">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Business Solutions page layout */
+.bs-hero{position:relative;isolation:isolate;min-height:490px;display:flex;align-items:center;overflow:hidden;background:#071522}
+.bs-hero:before{content:"";position:absolute;inset:0;z-index:-2;background:url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=85") center 43%/cover no-repeat}
+.bs-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,17,28,.94) 0%,rgba(4,17,28,.82) 48%,rgba(4,17,28,.30) 100%)}
+.bs-hero .wrap{padding:88px 24px 92px}
+.bs-hero .eyebrow{color:#a9dff4}
+.bs-hero h1{color:#fff;font-size:clamp(2.65rem,5.5vw,4.7rem);max-width:15ch;line-height:1.04;margin:16px 0}
+.bs-hero .lead{color:#e0ebf0;max-width:62ch;font-size:1.12rem;line-height:1.75}
+.bs-hero .btn{margin-top:14px}
+.bs-proof{background:#071522;color:#fff;border-bottom:4px solid #8fc9e2}
+.bs-proof .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.bs-proof-item{padding:24px 28px;border-right:1px solid #ffffff25}
+.bs-proof-item:last-child{border-right:0}
+.bs-proof-item strong{display:block;color:#b9e4f4;font:900 1rem "Arial Black",Arial,sans-serif;margin-bottom:5px}
+.bs-proof-item span{font-size:.88rem;color:#d0dce3}
+.bs-intro{padding:78px 0 42px}
+.bs-intro-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:58px;align-items:start}
+.bs-intro h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.12;max-width:14ch;margin:10px 0}
+.bs-intro-copy{font-size:1.03rem;color:#526673;line-height:1.9}
+.bs-label{display:inline-block;color:#397f9d;font-weight:900;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
+.bs-services{padding:50px 0 82px;background:#f3f8fb;border-block:1px solid #dce7ed}
+.bs-section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:30px}
+.bs-section-head h2{font-size:clamp(2rem,4vw,3rem);margin:9px 0 0}
+.bs-section-head p{max-width:45ch;color:#60727d;margin:0}
+.bs-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.bs-card{background:#fff;border:1px solid #dce7ed;padding:28px;min-height:265px;position:relative;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.bs-card:hover{transform:translateY(-4px);border-color:#8fc9e2;box-shadow:0 16px 34px rgba(7,21,34,.08)}
+.bs-card-number{font:900 .75rem "Arial Black",Arial,sans-serif;color:#397f9d;letter-spacing:.12em;margin-bottom:24px}
+.bs-card h3{font-size:1.28rem;line-height:1.2;margin:0 0 12px}
+.bs-card p{font-size:.94rem;color:#526673;line-height:1.8;margin:0}
+.bs-card:after{content:"";height:3px;width:42px;background:#8fc9e2;margin-top:auto;padding-top:0;position:relative;top:20px}
+.bs-audience{padding:78px 0}
+.bs-audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.bs-audience h2{font-size:clamp(2rem,4vw,3rem);margin:10px 0 16px}
+.bs-audience p{color:#526673}
+.bs-audience-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bs-audience-list span{padding:17px 18px;background:#f3f8fb;border-left:3px solid #8fc9e2;color:#071522;font-weight:800;font-size:.9rem}
+.bs-boundaries{padding:58px 0;background:#edf7fb;border-block:1px solid #dce7ed}
+.bs-boundaries .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:45px;align-items:start}
+.bs-boundaries h2{font-size:clamp(1.7rem,3vw,2.35rem);margin:8px 0}
+.bs-boundaries p{color:#465b68;line-height:1.85}
+.bs-cta{padding:74px 0;background:#071522;color:#fff}
+.bs-cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:36px}
+.bs-cta h2{font-size:clamp(2rem,4vw,3rem);color:#fff;max-width:18ch;margin:8px 0 12px}
+.bs-cta p{color:#cbd9e1;max-width:58ch;margin:0}
+.bs-cta .btn{white-space:nowrap}
+@media(max-width:850px){.bs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bs-intro-grid,.bs-audience-grid,.bs-boundaries .wrap{grid-template-columns:1fr;gap:24px}.bs-section-head{display:block}.bs-section-head p{margin-top:12px}}
+@media(max-width:600px){.bs-hero{min-height:510px}.bs-hero .wrap{padding:68px 18px}.bs-hero:after{background:linear-gradient(90deg,rgba(4,17,28,.92),rgba(4,17,28,.62))}.bs-proof .wrap{grid-template-columns:1fr}.bs-proof-item{padding:17px 20px;border-right:0;border-bottom:1px solid #ffffff25}.bs-proof-item:last-child{border-bottom:0}.bs-intro{padding:58px 0 25px}.bs-grid{grid-template-columns:1fr}.bs-card{min-height:0}.bs-card:after{margin-top:22px}.bs-audience-list{grid-template-columns:1fr}.bs-cta .wrap{display:block}.bs-cta .btn{margin-top:24px}.bs-cta{padding:58px 0}}
+@media(prefers-reduced-motion:reduce){.bs-card{transition:none}.bs-card:hover{transform:none}}
+</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Business Solutions","url":"https://nexusville.co.za/business-solutions.html","description":"Nexusville's business solutions division supports enterprise development, organisational readiness and practical business growth.","isPartOf":{"@type":"WebSite","name":"Nexusville (Pty) Ltd","url":"https://nexusville.co.za/"},"about":{"@type":"Organization","name":"Nexusville (Pty) Ltd","url":"https://nexusville.co.za/"}}
 </script>
@@ -27,51 +79,64 @@
 </nav>
 </div></header>
 <main>
-<section class="hero"><div class="wrap">
-<div class="eyebrow">Division 04 · Enterprise</div>
-<h1>Practical solutions for stronger, more capable businesses.</h1>
-<p class="lead">Nexusville Business Solutions focuses on enterprise development, organisational readiness and practical support that helps businesses and community organisations build stronger foundations for sustainable growth.</p>
-<a class="btn primary" href="contact.html">Discuss a business enquiry <span aria-hidden="true">↗</span></a>
-</div></section>
-<section><div class="wrap prose">
-<p class="meta">Nexusville (Pty) Ltd · Business Solutions · South Africa</p>
-<h2>Our approach</h2>
-<p>Businesses need more than an idea to grow. They need sound organisation, clear information, reliable processes, appropriate compliance awareness and connections to relevant opportunities. Our Business Solutions division brings these practical building blocks together through a development-minded, partnership-led approach.</p>
-<p>We work to understand each organisation's stage, objectives and operating context before discussing an appropriate scope of support. Any services are subject to a clear engagement, agreed deliverables and the capabilities required for the work.</p>
-<h2>Areas of focus</h2>
-<div class="card" style="padding:24px;margin:22px 0">
-<h3>Enterprise and business development</h3>
-<p>Business planning support, opportunity mapping, organisational development and practical steps to strengthen a business's foundations.</p>
+<section class="bs-hero">
+<div class="wrap">
+<div class="eyebrow">Nexusville (Pty) Ltd · Business Solutions</div>
+<h1>Stronger businesses. Better foundations. Sustainable growth.</h1>
+<p class="lead">Practical enterprise support for businesses and community organisations — helping turn plans into organised action, build operational readiness and navigate opportunities for growth.</p>
+<a class="btn primary" href="contact.html">Discuss your business needs <span aria-hidden="true">↗</span></a>
 </div>
-<div class="card" style="padding:24px;margin:22px 0">
-<h3>Administrative and organisational readiness</h3>
-<p>Support with organising business information, preparing administrative records, improving internal processes and understanding routine business requirements.</p>
+</section>
+<section class="bs-proof" aria-label="Our approach">
+<div class="wrap">
+<div class="bs-proof-item"><strong>Enterprise development</strong><span>Build stronger organisational foundations.</span></div>
+<div class="bs-proof-item"><strong>Practical readiness</strong><span>Bring information, processes and priorities together.</span></div>
+<div class="bs-proof-item"><strong>Partnership-led</strong><span>Scope support around real organisational needs.</span></div>
 </div>
-<div class="card" style="padding:24px;margin:22px 0">
-<h3>Compliance and registration navigation</h3>
-<p>Guidance on navigating relevant business registration and compliance processes, identifying applicable requirements and preparing information for the appropriate authorities or professional advisers.</p>
+</section>
+<section class="bs-intro">
+<div class="wrap bs-intro-grid">
+<div><span class="bs-label">A practical approach</span><h2>Support that starts with understanding your business.</h2></div>
+<div class="bs-intro-copy">
+<p>Businesses need more than an idea to grow. They need sound organisation, clear information, reliable processes, appropriate compliance awareness and connections to relevant opportunities. Nexusville Business Solutions brings these practical building blocks together through a development-minded, partnership-led approach.</p>
+<p>We first seek to understand each organisation's stage, objectives and operating context. The scope of any engagement, deliverables, responsibilities and applicable fees are discussed and agreed before work begins.</p>
 </div>
-<div class="card" style="padding:24px;margin:22px 0">
-<h3>Funding and procurement readiness</h3>
-<p>Help organisations understand opportunity criteria, organise supporting information and prepare for suitable funding, supplier-development or procurement opportunities. Funding is never guaranteed.</p>
 </div>
-<div class="card" style="padding:24px;margin:22px 0">
-<h3>Digital and operational solutions</h3>
-<p>Practical digital tools, workflow improvements and operational ideas that can help organisations communicate, manage information and work more effectively.</p>
+</section>
+<section class="bs-services">
+<div class="wrap">
+<div class="bs-section-head">
+<div><span class="bs-label">What we focus on</span><h2>Business support, made practical.</h2></div>
+<p>Explore the areas where we aim to help organisations become more prepared, informed and operationally capable.</p>
 </div>
-<h2>Who we engage with</h2>
-<p>Our intended engagement areas include start-ups, small and growing businesses, community organisations, development partners, suppliers and institutions seeking practical enterprise support. The appropriate scope depends on the organisation's needs and the agreed engagement.</p>
-<h2>Responsible service boundaries</h2>
-<p>Nexusville does not represent this page as legal, tax, audit, accounting or regulated financial advice. Where a matter requires a registered professional or decision by a public authority, clients should obtain advice from the appropriately qualified professional or institution. Registration, certification, funding and procurement outcomes remain subject to the relevant authority's rules and independent decisions.</p>
-<h2>Start a conversation</h2>
-<p>Tell us about your organisation, the challenge you are working to address and the kind of support you are exploring. Our team can review the enquiry and discuss whether it fits our scope.</p>
-<p><a class="btn dark" href="contact.html">Contact Nexusville <span aria-hidden="true">↗</span></a></p>
-</div></section>
-<section class="alt"><div class="wrap">
-<h2>Building sustainable futures through stronger enterprises.</h2>
-<p>Business Solutions is one of Nexusville's four connected strategic divisions.</p>
-<a class="btn secondary" href="divisions.html">Explore our four divisions</a>
-</div></section>
+<div class="bs-grid">
+<article class="bs-card"><span class="bs-card-number">01 / GROWTH</span><h3>Enterprise &amp; business development</h3><p>Business planning support, opportunity mapping, organisational development and practical steps to strengthen a business's foundations.</p></article>
+<article class="bs-card"><span class="bs-card-number">02 / OPERATIONS</span><h3>Administrative &amp; organisational readiness</h3><p>Organising business information, preparing administrative records, improving internal processes and understanding routine business requirements.</p></article>
+<article class="bs-card"><span class="bs-card-number">03 / COMPLIANCE</span><h3>Compliance &amp; registration navigation</h3><p>Understanding relevant registration and compliance processes, identifying applicable requirements and preparing information for the appropriate authorities or professional advisers.</p></article>
+<article class="bs-card"><span class="bs-card-number">04 / OPPORTUNITY</span><h3>Funding &amp; procurement readiness</h3><p>Understanding opportunity criteria, organising supporting information and preparing for suitable funding, supplier-development or procurement opportunities. Funding is never guaranteed.</p></article>
+<article class="bs-card"><span class="bs-card-number">05 / DIGITAL</span><h3>Digital &amp; operational solutions</h3><p>Practical digital tools, workflow improvements and operational ideas that can help organisations communicate, manage information and work more effectively.</p></article>
+<article class="bs-card"><span class="bs-card-number">06 / COLLABORATION</span><h3>Partnership &amp; opportunity coordination</h3><p>Exploring suitable connections with development partners, institutions and business networks where shared objectives and clear responsibilities exist.</p></article>
+</div>
+</div>
+</section>
+<section class="bs-audience">
+<div class="wrap bs-audience-grid">
+<div><span class="bs-label">Who we engage with</span><h2>For organisations building their next chapter.</h2><p>Our intended engagement areas include emerging and established enterprises, community organisations and institutions seeking practical support. The appropriate scope depends on each organisation's needs and the agreed engagement.</p></div>
+<div class="bs-audience-list"><span>Start-ups &amp; entrepreneurs</span><span>Small and growing businesses</span><span>Community organisations</span><span>Development partners</span><span>Suppliers &amp; service providers</span><span>Institutions &amp; local initiatives</span></div>
+</div>
+</section>
+<section class="bs-boundaries">
+<div class="wrap">
+<div><span class="bs-label">Responsible engagement</span><h2>Clear scope. Honest expectations.</h2></div>
+<div><p>Nexusville does not represent this page as legal, tax, audit, accounting or regulated financial advice. Where a matter requires a registered professional or a decision by a public authority, clients should obtain advice from the appropriately qualified professional or institution.</p><p>Registration, certification, funding and procurement outcomes remain subject to the relevant authority's rules and independent decisions. Services are subject to capability, due diligence, a defined scope and a formal agreement where applicable.</p></div>
+</div>
+</section>
+<section class="bs-cta">
+<div class="wrap">
+<div><span class="bs-label">Start a conversation</span><h2>Let's understand what your organisation needs.</h2><p>Tell us about your organisation, the challenge you are working to address and the kind of support you are exploring. Our team can review the enquiry and discuss whether it fits our scope.</p></div>
+<a class="btn primary" href="contact.html">Contact Nexusville <span aria-hidden="true">↗</span></a>
+</div>
+</section>
 </main>
 <footer class="site"><div class="wrap footer-main">
 <div class="footer-intro">
