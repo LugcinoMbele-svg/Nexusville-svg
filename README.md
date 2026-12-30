@@ -29,6 +29,8 @@ Nexusville (Pty) Ltd focuses on infrastructure and integrated development, inclu
 - About — `about.html`
 - Company Profile — `company-profile.html`
 - Leadership & Governance — `leadership.html`
+- Nexusville Developments (Pty) Ltd — `nexusville-developments.html`
+- ICT Solutions — `ict-solutions.html`
 - Strategic Divisions — `divisions.html`
 - Development Opportunities — `development-opportunities.html`
 - Green Village — `green-village.html`
