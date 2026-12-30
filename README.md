@@ -33,6 +33,7 @@ Nexusville (Pty) Ltd focuses on infrastructure and integrated development, inclu
 - ICT Solutions — `ict-solutions.html`
 - NCEE National Commercial Economic Ecosystem — `ncee.html`
 - NCEE 12 Economic Pillars — `ncee-pillars.html`
+- NCEE Investment & Partnership Proposition — `ncee-partnerships.html`
 - Strategic Divisions — `divisions.html`
 - Development Opportunities — `development-opportunities.html`
 - Green Village — `green-village.html`
