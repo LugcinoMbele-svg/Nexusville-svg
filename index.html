@@ -86,10 +86,18 @@
     .group-company-card p { line-height:1.7; }
     .ncee-home-images { min-width:0; }
     .ncee-home-images img { min-width:0; }
+    /* Match the clean grouped navigation used on the iKhaya page. */
+    header { position:sticky; top:0; z-index:1000; color:#071522; background:rgba(255,255,255,.97); border-bottom:1px solid #dce7ed; box-shadow:0 5px 22px rgba(7,21,34,.06); backdrop-filter:blur(12px); }
+    .nav { height:82px; }
+    .wordmark strong { color:#071522; }
+    .wordmark span { color:#397f9d; }
+    header #site-nav { max-width:none; width:auto; flex:1 1 auto; min-width:0; }
+    header #site-nav .nav-dropdown-toggle { color:#314553; }
     @media (min-width:901px) {
-      .nav { width:min(1440px, calc(100% - 56px)); max-width:1440px; margin-inline:auto; gap:18px; }
-      nav { flex-wrap:wrap; justify-content:flex-end; gap:10px 17px; max-width:76%; }
-      nav a { white-space:nowrap; }
+      .nav { width:min(1440px, calc(100% - 56px)); max-width:1440px; margin-inline:auto; gap:clamp(10px,1.2vw,18px); }
+      #site-nav { flex-wrap:nowrap; justify-content:flex-end; gap:clamp(3px,.5vw,8px); max-width:none; }
+      #site-nav .nav-dropdown-toggle { font-size:clamp(.72rem,.85vw,.86rem); padding:9px clamp(7px,.7vw,11px); }
+      .nav-cta { white-space:nowrap; flex:0 0 auto; }
       .hero { min-height:clamp(680px, 82vh, 860px); }
       .group-company-grid { align-items:stretch; }
     }
@@ -249,11 +257,8 @@
     </section>
   </main>
   <footer><div class="wrap footer-row"><a class="wordmark" href="#home"><strong>NEXUSVILLE</strong><span>(Pty) Ltd · South Africa</span></a><div class="footer-note">Building Sustainable Futures.<br><strong>Head office:</strong> E169 Embuthweni Road, Mpumalanga E, Mpumalanga Township, KwaZulu-Natal 3699, South Africa</div><div class="footer-links"><a href="about.html">About Nexusville</a><a href="company-profile.html">Company Profile</a><a href="divisions.html">Strategic Divisions</a><a href="business-solutions.html">Business Solutions</a><a href="green-village.html">Green Village</a><a href="development-opportunities.html">Development Opportunities</a><a href="partnerships.html">Partnerships</a><a href="partnerships.html#npo-partner">NPO Partner: Nomduva Community Empowerment Project (NCEP)</a><a href="https://nomduva.org.za" target="_blank" rel="noopener noreferrer">Visit NCEP</a><a href="contact.html">Contact</a><a href="sitemap.xml">Sitemap</a><a href="privacy-policy.html">Privacy</a><a href="cookie-policy.html">Cookies</a><a href="terms.html">Terms</a><a href="popia.html">POPIA</a><a href="paia-manual.html">PAIA Manual</a><a href="disclaimer.html">Disclaimer</a></div><div class="footer-note">© <span id="year">2026</span> Nexusville (Pty) Ltd. All rights reserved.</div></div></footer>
+  <script src="script.js" defer></script>
   <script>
-    const toggle=document.getElementById('menu-toggle');
-    const nav=document.getElementById('site-nav');
-    toggle.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));nav.classList.toggle('open',!expanded);toggle.textContent=expanded?'Menu':'Close';});
-    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='Menu';}));
     document.getElementById('year').textContent=new Date().getFullYear();
   </script>
 </body>
