@@ -226,3 +226,19 @@ header.site .brand .word,header.site .brand .tag{display:none!important}
   header.site .brand,.sitebar .brand{width:92px;height:70px;min-width:92px}
   header.site .brand::before,.sitebar .brand::before{width:92px;height:70px;flex-basis:92px}
 }
+
+/* Homepage uses the same official image wordmark as every inner page */
+.wordmark{
+  display:inline-flex!important;align-items:center;justify-content:flex-start;
+  width:112px;height:86px;min-width:112px;overflow:visible;
+  font-size:0!important;line-height:0!important;
+}
+.wordmark strong,.wordmark span{display:none!important}
+.wordmark::before{
+  content:"";display:block;width:112px;height:86px;flex:0 0 112px;
+  background:url("nexusville-group-logo.webp") center/contain no-repeat;
+}
+@media(max-width:900px){
+  .wordmark{width:92px;height:70px;min-width:92px}
+  .wordmark::before{width:92px;height:70px;flex-basis:92px}
+}
