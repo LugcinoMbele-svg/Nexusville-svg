@@ -92,15 +92,11 @@
       try {
         var payload = {};
         new FormData(form).forEach(function (value, key) { payload[key] = value; });
+        // Use one verified inbox so the first FormSubmit activation covers all website forms.
+        // The enquiry pathway remains in the submitted message for internal routing.
         var recipient = 'info@nexusville.co.za';
-        if (form.id === 'contact-enquiry') {
-          var topicField = form.querySelector('[name="topic"]');
-          var topic = topicField ? topicField.value.toLowerCase() : '';
-          if (topic.indexOf('career') !== -1) recipient = 'careers@nexusville.co.za';
-          else if (topic.indexOf('support') !== -1) recipient = 'support@nexusville.co.za';
-          else if (topic.indexOf('sales') !== -1 || topic.indexOf('business solutions') !== -1) recipient = 'sales@nexusville.co.za';
-          else if (topic.indexOf('nyadf') !== -1) recipient = 'nyadf@nexusville.co.za';
-        }
+        payload._replyto = payload.email || '';
+        payload._url = window.location.href;
         var response = await fetch('https://formsubmit.co/ajax/' + recipient, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
